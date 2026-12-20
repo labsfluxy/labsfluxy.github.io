@@ -1,7 +1,19 @@
-# Fluxy Labs
+# Fluxy Labs website
 
-Official bilingual mobile game portfolio, hosted on GitHub Pages.
+A lightweight static, bilingual developer portfolio for GitHub Pages. No backend or build dependencies required.
 
-## Deploy
+## Publish
 
-Enable Settings → Pages → Deploy from a branch → main → /(root).
+In this repository, open Settings → Pages → Build and deployment, select Deploy from a branch, choose main and /(root), then Save. Future pushes to main deploy automatically.
+
+## Maintain
+
+- English: index.html; Arabic: ar/index.html; both are static for search indexing.
+- Update both language pages when adding games; preserve package IDs and official Google Play links.
+- Shared styles and filter script: style.css and script.js.
+- App icons are externally referenced from official Google Play listings; replace with owned local assets if URLs change.
+- Existing privacy policy is copied verbatim; owner must review per-game SDKs and data collection, legal and store requirements before relying on it.
+- app-ads.txt intentionally not published until publisher authorization records are supplied and confirmed.
+- No dependencies or tracking scripts. Contact uses email links.
+
+Preview locally with `python3 -m http.server 8000`.
