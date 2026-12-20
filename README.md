@@ -17,3 +17,7 @@ In this repository, open Settings → Pages → Build and deployment, select Dep
 - No dependencies or tracking scripts. Contact uses email links.
 
 Preview locally with `python3 -m http.server 8000`.
+
+## Portfolio v2
+
+11 published games have bilingual details pages. Five confirmed titles are listed separately in closed testing; their public cards use typographic title treatments rather than unconfirmed app icons. No public installation links are displayed for these games.
