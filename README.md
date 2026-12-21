@@ -20,4 +20,8 @@ Preview locally with `python3 -m http.server 8000`.
 
 ## Portfolio v2
 
-11 published games have bilingual details pages. Five confirmed titles are listed separately in closed testing; their public cards use typographic title treatments rather than unconfirmed app icons. No public installation links are displayed for these games.
+12 published games have bilingual details pages. Five confirmed titles are listed separately in closed testing; their public cards use typographic title treatments rather than unconfirmed app icons. No public installation links are displayed for these games.
+
+## Catalog update (21 December 2026)
+
+Collect It (com.fluxylabs.collect_it) moved to production. Closed testing: Ala Rasak, Shelf Sorting, Fahman, Traffic Jam, and Rassha. The website does not show private Play Console analytics. Collect It uses temporary title artwork until an official icon is available.
