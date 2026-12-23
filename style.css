@@ -5,7 +5,7 @@
 @font-face{font-family:"Baloo Bhaijaan 2";src:url("fonts/baloo-bhaijaan-2-variable.ttf") format("truetype");font-weight:400 800;font-display:swap;font-style:normal}
 @font-face{font-family:Lalezar;src:url("fonts/lalezar-regular.ttf") format("truetype");font-weight:400;font-display:swap;font-style:normal}
 :root{--font-latin:Manrope,"Baloo Bhaijaan 2",system-ui,sans-serif;--font-arabic:"Baloo Bhaijaan 2",Manrope,Tahoma,Arial,sans-serif;--font-display-arabic:Lalezar,"Baloo Bhaijaan 2",Tahoma,Arial,sans-serif}
-body{font-family:var(--font-latin);font-weight:450;line-height:1.7}html[lang=ar] body,:lang(ar){font-family:var(--font-arabic)}html[lang=ar] body{font-weight:500;line-height:1.75}
+body{font-family:var(--font-latin);font-weight:450;line-height:1.7}html[lang=ar] body,[lang=ar]{font-family:var(--font-arabic)}html[lang=ar] body{font-weight:500;line-height:1.75}
 .brand,html[lang=ar] .brand{font-family:var(--font-latin);font-weight:800;letter-spacing:-.07em}
 h1,h2,h3{font-family:Manrope,Lalezar,"Baloo Bhaijaan 2",sans-serif;font-weight:800}h1{letter-spacing:-.06em;line-height:1.02}h2{letter-spacing:-.04em}h3{letter-spacing:-.025em}.hero h1{line-height:1.02}.intro{font-weight:450;line-height:1.7}.category,.kicker{font-weight:750}.game-info p,.feature-info p{font-weight:450}.btn,.store-btn,.filter,.links,.details-link{font-weight:700}.game-info h3,.feature-info h3{font-weight:800}
 .beta-art span,.beta-info h3[dir=auto]{font-family:var(--font-display-arabic);font-weight:400;font-synthesis:none;line-height:1.3;letter-spacing:0}
