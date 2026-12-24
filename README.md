@@ -20,7 +20,7 @@ Preview locally with `python3 -m http.server 8000`.
 
 ## Portfolio v2
 
-12 published games have bilingual details pages. Five confirmed titles are listed separately in closed testing; their public cards use typographic title treatments rather than unconfirmed app icons. No public installation links are displayed for these games.
+13 published games have bilingual details pages. Four confirmed titles are listed separately in closed testing; their public cards use typographic title treatments rather than unconfirmed app icons. No public installation links are displayed for these games.
 
 ## Catalog update (21 December 2026)
 
@@ -29,3 +29,7 @@ Collect It (com.fluxylabs.collect_it) moved to production. Closed testing: Ala R
 ## Names and guides (23 December 2026)
 
 Game names follow the live Google Play titles. Site search ignores Arabic diacritics and hamza; add old or alternative names to data-search. share-en.png and share-ar.png are the link preview images.
+
+## Catalog update (24 December 2026)
+
+Fahman (com.fluxylabs.fahman) is publicly listed on Google Play and has bilingual detail pages at /games/fahman/ and /ar/games/fahman/. Four games remain in closed testing.
